@@ -20,6 +20,6 @@ I study public reporting, map evidence to MITRE ATT&CK, and build tools that hel
 
 These are submitted public pull requests. They do not imply employment, official affiliation, or merged status.
 
-## Skills
+## Skills and interests
 
-Python · Java · TypeScript · JavaScript · Git · pytest · JUnit · Playwright · SARIF · JSON · MITRE ATT&CK · static analysis · accessibility testing
+Cyber Threat Intelligence · Digital forensics · MITRE ATT&CK · Static analysis · Accessibility testing · Internet of Things (IoT) · Robotics
